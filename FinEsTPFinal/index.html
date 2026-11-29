@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Cultural JEI - Plan FinEs</title>
+
+    <!-- Google Fonts: Zalando Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@200..900&family=Zalando+Sans+Expanded:wght@200..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Organismo: Encabezado principal -->
+    <header class="encabezado-principal">
+        <a href="#inicio" class="logo">Plan FinEs · JEI</a>
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#actividades">Talleres</a>
+            <a href="#salud-comunidad">Salud y Comunidad</a>
+            <a href="#donaciones">Donaciones</a>
+            <a href="#contacto">Voluntariado</a>
+            <a href="#ubicacion">Ubicación y Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Organismo: Hero / Portada -->
+        <section id="inicio" class="seccion-hero" aria-labelledby="titulo-principal">
+            <h1 id="titulo-principal">Centro Cultural JEI de La Plata</h1>
+            <p>Terminá tus estudios primarios o secundarios, aprobá las materias que tenés pendientes y obtené tu título de forma gratuita. Este programa educativo está destinado a jóvenes, adultos y personas mayores. </p>
+            <div class="hero-acciones">
+                <a href="#actividades" class="btn-primario">Ver talleres</a>
+                <a href="#ubicacion" class="btn-secundario">Saber más</a>
+            </div>
+        </section>
+
+       <!-- Sección 1: Talleres y Actividades (Grilla 1 col -> 6 cols -> 12 cols) -->
+        <section id="actividades" class="seccion" aria-labelledby="titulo-actividades">
+            <h2 id="titulo-actividades" class="titulo-seccion">Talleres y Actividades</h2>
+            <p class="bajada-seccion">Plan FinEs te permite cursar, de manera semipresencial y gratuita, el trayecto primario y/o secundario o rendir las materias que tengas pendientes, acompañado de docentes tutores.</p>
+
+            <div class="grilla-sistema grilla-actividades">
+                <!-- Molécula: Tarjeta 1 -->
+                <article class="tarjeta-actividad span-t-3 span-d-4">
+                    <div class="tarjeta-actividad-cuerpo">
+                        <figure class="imagen-actividad">
+                            <img src="data/Deudores.png" alt="Estudiante repasando apuntes para rendir materias pendientes">
+                        </figure>
+                        <div class="info-actividad">
+                            <span class="etiqueta-categoria">Educación</span>
+                            <h3>Deudores</h3>
+                            <p>Si terminaste de cursar el último año de la escuela secundaria y adeudás materias.</p>
+                            <a class="btn-primario">Inscribirme</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Molécula: Tarjeta 2 -->
+                <article class="tarjeta-actividad span-t-3 span-d-4">
+                    <div class="tarjeta-actividad-cuerpo">
+                        <figure class="imagen-actividad">
+                            <img src="data/Secundario.png" alt="Grupo de estudio trabajando en el trayecto secundario">
+                        </figure>
+                        <div class="info-actividad">
+                            <span class="etiqueta-categoria">Educación</span>
+                            <h3>Trayecto Secundaria</h3>
+                            <p>Si querés cursar el trayecto de educación secundaria completo o los años que te faltan.</p>
+                            <a class="btn-primario">Inscribirme</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Molécula: Tarjeta 3 -->
+                <article class="tarjeta-actividad span-t-6 span-d-4">
+                    <div class="tarjeta-actividad-cuerpo">
+                        <figure class="imagen-actividad">
+                            <img src="data/Primario.png" alt="Materiales de lectura y escritura para educación primaria">
+                        </figure>
+                        <div class="info-actividad">
+                            <span class="etiqueta-categoria">Educación</span>
+                            <h3>Trayecto Primario</h3>
+                            <p>Si querés cursar el trayecto de educación primaria completo o los años que te faltan.</p>
+                            <a= class="btn-primario">Inscribirme</a> 
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección 2: Salud y Comunidad (Demostración principal de Container Queries) -->
+        <section id="salud-comunidad" class="seccion salud-comunidad" aria-labelledby="titulo-salud">
+    <h2 id="titulo-salud" class="titulo-seccion">Salud y Comunidad</h2>
+    <p class="bajada-seccion">Espacios gratuitos de cuidado integral, prevención y acompañamiento pensados para fortalecer los lazos del barrio.</p>
+<!-- Grilla: 1 col Mobile | 2 por fila Tablet (span-t-3) | 2 por fila Desktop (span-d-6) -->
+            <div class="grilla-sistema grilla-servicios">
+                <!-- Card 1 -->
+                <article class="tarjeta-comunidad span-t-3 span-d-6">
+                    <div class="tarjeta-comunidad-cuerpo">
+                        <div class="icono-servicio" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 21s-7-4.35-9.5-8.5C.6 9.35 2.4 5 6.5 5c2.2 0 4 1.2 5.5 3 1.5-1.8 3.3-3 5.5-3C21.6 5 23.4 9.35 21.5 12.5 19 16.65 12 21 12 21z"/>
+                                <path d="M12 9v6"/>
+                                <path d="M9 12h6"/>
+                            </svg>
+                        </div>
+                        <div class="texto-comunidad">
+                            <h3>Jornada gratuita de Vacunación y testeo</h3>
+                            <p class="descripcion-comunidad">Debe presentar libreta de vacunación y DNI. ¡Acercate a cuidar tu salud!</p>
+                        </div>
+                        <dl class="meta-comunidad">
+                            <div class="item-agenda">
+                                <dt class="meta-etiqueta">Horario:</dt>
+                                <dd>Martes 21 de diciembre, 14hs a 18hs</dd>
+                            </div>
+                            <div class="meta-item">
+                                <dt class="meta-etiqueta">Dirigido a:</dt>
+                                <dd>Toda la comunidad y familias de la zona.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="tarjeta-comunidad span-t-3 span-d-6">
+                    <div class="tarjeta-comunidad-cuerpo">
+                        <div class="icono-servicio" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                            </svg>
+                        </div>
+                        <div class="texto-comunidad">
+                            <h3>Kermés: juegos para toda la familia</h3>
+                            <p class="descripcion-comunidad">¡Vení con nosotros a compartir un día de juegos y diversión en familia!</p>
+                        </div>
+                        <dl class="meta-comunidad">
+                            <div class="item-agenda">
+                                <dt class="meta-etiqueta">Horario:</dt>
+                                <dd>Domingo 6 de diciembre, desde las 15hs</dd>
+                            </div>
+                            <div class="meta-item">
+                                <dt class="meta-etiqueta">Dirigido a:</dt>
+                                <dd>Toda la comunidad y familias de la zona.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="tarjeta-comunidad span-t-3 span-d-6">
+                    <div class="tarjeta-comunidad-cuerpo">
+                        <div class="icono-servicio" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="4" r="2"/>
+                                <circle cx="18" cy="8" r="2"/>
+                                <circle cx="20" cy="16" r="2"/>
+                                <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>
+                            </svg>
+                        </div>
+                        <div class="texto-comunidad">
+                            <h3>Jornada gratuita de castración y vacunación antirrábica</h3>
+                            <p class="descripcion-comunidad">Vení a castrar o vacunar a tu mascota. Reciben atención perros y gatos.</p>
+                        </div>
+                        <dl class="meta-comunidad">
+                            <div class="item-agenda">
+                                <dt class="meta-etiqueta">Horario:</dt>
+                                <dd>Jueves 13 de diciembre, de 8:30hs a 12hs</dd>
+                            </div>
+                            <div class="meta-item">
+                                <dt class="meta-etiqueta">Dirigido a:</dt>
+                                <dd>Perros y gatos</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="tarjeta-comunidad span-t-3 span-d-6">
+                    <div class="tarjeta-comunidad-cuerpo">
+                        <div class="icono-servicio" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
+                                <path d="M9 18h6"/>
+                                <path d="M10 22h4"/>
+                            </svg>
+                        </div>
+                        <div class="texto-comunidad">
+                            <h3>Curso de habilidades para emprender</h3>
+                            <p class="descripcion-comunidad">Capacitación para emprendedores con entrega de certificado oficial.</p>
+                        </div>
+                        <dl class="meta-comunidad">
+                            <div class="item-agenda">
+                                <dt class="meta-etiqueta">Horario:</dt>
+                                <dd>Lunes de 17hs a 21hs</dd>
+                            </div>
+                            <div class="meta-item">
+                                <dt class="meta-etiqueta">Dirigido a:</dt>
+                                <dd>Jóvenes, adultos y personas mayores.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    <script>
+        function seleccionarMonto(monto, boton) {
+            document.getElementById('monto-donacion').value = monto;
+            document.querySelectorAll('.btn-monto').forEach(btn => btn.classList.remove('activo'));
+            boton.classList.add('activo');
+        }
+
+        function formatearTarjeta(input) {
+            const digitos = input.value.replace(/\D/g, '').slice(0, 16);
+            input.value = digitos.replace(/(\d{4})(?=\d)/g, '$1 ');
+        }
+
+        function formatearVencimiento(input) {
+            const digitos = input.value.replace(/\D/g, '').slice(0, 4);
+            input.value = digitos.length > 2 ? digitos.slice(0, 2) + '/' + digitos.slice(2) : digitos;
+        }
+
+        function enviarDonacion(event) {
+            event.preventDefault();
+            const monto = document.getElementById('monto-donacion').value;
+            const mensaje = document.getElementById('mensaje-donacion');
+            mensaje.textContent = `¡Gracias por tu donación de $${Number(monto).toLocaleString('es-AR')}! (Simulación de pago con tarjeta)`;
+            event.target.reset();
+            document.getElementById('monto-donacion').value = 2500;
+            document.querySelectorAll('.btn-monto').forEach((btn, i) => btn.classList.toggle('activo', i === 1));
+        }
+    </script>
+    
+    <!-- Sección 3 y 4: Donaciones y Voluntariado (6 + 6 columnas en Desktop) -->
+        <div class="grilla-sistema seccion-pares">
+            <!-- Sección 3: Donaciones -->
+            <section id="donaciones" class="seccion donaciones span-t-6 span-d-6" aria-labelledby="titulo-donaciones">
+                <h2 id="titulo-donaciones" class="titulo-seccion">Donaciones</h2>
+                <p class="bajada-seccion">Tu aporte solidario ayuda a sostener los talleres, materiales y actividades comunitarias del Centro Cultural JEI.</p>
+
+                <div class="panel-donaciones">
+                    <form class="formulario-contacto formulario-donacion">
+                        <div class="montos-rapidos" role="group" aria-label="Montos sugeridos">
+                            <button type="button" class="btn-monto">$1.000</button>
+                            <button type="button" class="btn-monto activo">$2.500</button>
+                            <button type="button" class="btn-monto">$5.000</button>
+                        </div>
+
+                        <label class="campo-etiqueta" for="monto-donacion">Monto a donar (ARS)</label>
+                        <input id="monto-donacion" class="campo-input" type="number" value="2500" placeholder="Otro monto">
+
+                        <label class="campo-etiqueta" for="titular-tarjeta">Titular de la tarjeta</label>
+                        <input id="titular-tarjeta" class="campo-input" type="text" placeholder="Nombre como figura en la tarjeta">
+
+                        <label class="campo-etiqueta" for="numero-tarjeta">Número de tarjeta (Crédito / Débito)</label>
+                        <input id="numero-tarjeta" class="campo-input" type="text" placeholder="0000 0000 0000 0000">
+
+                        <div class="fila-doble">
+                            <div>
+                                <label class="campo-etiqueta" for="vencimiento-tarjeta">Vencimiento</label>
+                                <input id="vencimiento-tarjeta" class="campo-input" type="text" placeholder="MM/AA">
+                            </div>
+                            <div>
+                                <label class="campo-etiqueta" for="cvv-tarjeta">CVV</label>
+                                <input id="cvv-tarjeta" class="campo-input" type="password" placeholder="123">
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn-primario">Donar con tarjeta</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Sección 4: Voluntariado -->
+            <section id="contacto" class="seccion contacto span-t-6 span-d-6" aria-labelledby="titulo-contacto">
+                <h2 id="titulo-contacto" class="titulo-seccion">Voluntariado</h2>
+                <p class="bajada-seccion">Buscamos a personas apasionadas por la educación y la igualdad que quieran hacer un aporte a la comunidad. Háblanos de vos, y te contactaremos.</p>
+                <form class="formulario-contacto">
+                    <label class="campo-etiqueta" for="contacto-nombre">Nombre completo</label>
+                    <input id="contacto-nombre" class="campo-input" type="text" placeholder="Tu nombre y apellido">
+
+                    <label class="campo-etiqueta" for="contacto-email">Correo electrónico</label>
+                    <input id="contacto-email" class="campo-input" type="email" placeholder="Tu correo electrónico">
+
+                    <label class="campo-etiqueta" for="contacto-mensaje">Mensaje</label>
+                    <textarea id="contacto-mensaje" class="campo-input" rows="4" placeholder="Háblanos de vos..."></textarea>
+
+                    <button type="button" class="btn-primario">Enviar</button>
+                </form>
+            </section>
+        </div>
+
+                <!-- Sección 5: Ubicación (Bloque asimétrico 4 + 8 columnas en Desktop) -->
+        <section id="ubicacion" class="seccion ubicacion" aria-labelledby="titulo-ubicacion">
+            <h2 id="titulo-ubicacion" class="titulo-seccion">Ubicación y Contacto</h2>
+            <p class="bajada-seccion">Visitanos o encontranos fácilmente en nuestra sede:</p>
+
+            <div class="grilla-sistema contenedor-ubicacion">
+                <address class="datos-ubicacion span-t-6 span-d-4">
+                    <div class="item-ubicacion">
+                        <h3>
+                            <span class="icono-servicio icono-servicio--inline" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </span>
+                            Dirección
+                        </h3>
+                        <p>JEI Calle 140 y 525, San Carlos, La Plata</p>
+                    </div>
+
+                    <div class="item-ubicacion">
+                        <h3>
+                            <span class="icono-servicio icono-servicio--inline" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </span>
+                            Horarios de Atención
+                        </h3>
+                        <p>Lunes a Viernes: 09:00 - 18:00 hs<br>Sábados: 09:00 - 13:00 hs</p>
+                    </div>
+
+                    <div class="item-ubicacion">
+                        <h3>
+                            <span class="icono-servicio icono-servicio--inline" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                                </svg>
+                            </span>
+                            Correo Electrónico
+                        </h3>
+                        <p><a href="mailto:plan.fines@educacion.gob.ar">plan.fines@educacion.gob.ar</a></p>
+                    </div>
+                </address>
+
+                <!-- Mapa interactivo de Google Maps -->
+                <div class="mapa span-t-6 span-d-8">
+                    <iframe 
+                        title="Mapa de ubicación del Centro Cultural JEI en Calle 140 y 525, San Carlos"
+                        src="https://maps.google.com/maps?q=-34.9258287,-58.0113593&amp;z=18&amp;output=embed" 
+                        width="100%" 
+                        height="280" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+       <!-- Sección 6: Documentación desplegable -->
+        <section id="documentacion" class="seccion seccion-documentacion" aria-label="Documentación del proyecto">
+            <details class="acordeon-documentacion">
+                <summary class="titulo-documentacion">Documentación</summary>
+                <div class="contenido-documentacion">
+                    <h3 class="doc-subtitulo">a) Sobre el caso</h3>
+                    <p>Es un Centro Educativo y Comunitario de base social ubicado en San Carlos, en el partido de La Plata.
+                    Personas en situación de vulnerabilidad y trabajadores del barrio San Carlos y zonas aledañas, con enfoque en la inclusión y el desarrollo social. Se puede segmentar el público al que se dirige en tres grandes categorías relacionadas a la función que cumple: Adultos y jóvenes con trayectorias escolares interrumpidas, infancias y familias del barrio, vecinos con iniciativa social y comunitaria.
+                    El objetivo de la web es convocar, informar y vincular. Centralizar la información institucional del JEI para facilitar la inscripción al Plan FinEs y talleres, convocar nuevos voluntarios y donantes, y visibilizar las campañas de salud y comunitarias.</p>
+
+                    <!--Punto B: Análisis de referencia-->
+                    <div class="doc-bloque">
+                        <h3 class="doc-subtitulo">b) Análisis de referencia</h3>
+                        <p> El análisis vino mayoritariamente de la página de Instagram de la organización y en parte de la página de facebook. De ahí se extrajo la paleta de colores, las imágenes y la forma que tiene la organización de dirigirse con la comunidad. Puesto que no cuenta con página web propia.</p>
+
+                    <!-- PUNTO C: Variables del sistema -->
+                    <div class="doc-bloque">
+                        <h3 class="doc-subtitulo">c) Variables del sistema</h3>
+                        <p class="doc-intro">Tokens de diseño definidos en <code>:root</code> mediante CSS Custom Properties para mantener consistencia visual en todo el sitio.</p>
+
+                        <!-- 1. Paleta de colores -->
+                        <h4 class="doc-categoria">Paleta de colores institucional</h4>
+                        <div class="doc-grilla-colores">
+                            <div class="doc-muestra-color">
+                                <span class="doc-swatch" style="background-color: var(--color-primario);"></span>
+                                <div class="doc-token-info">
+                                    <strong>Verde JEI</strong>
+                                    <code>--color-primario</code>
+                                    <span>#2B5225</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-muestra-color">
+                                <span class="doc-swatch" style="background-color: var(--color-acento-primario);"></span>
+                                <div class="doc-token-info">
+                                    <strong>Rosa Justicia</strong>
+                                    <code>--color-acento-primario</code>
+                                    <span>#A6384D</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-muestra-color">
+                                <span class="doc-swatch" style="background-color: var(--color-acento-secundario);"></span>
+                                <div class="doc-token-info">
+                                    <strong>Celeste Igualdad</strong>
+                                    <code>--color-acento-secundario</code>
+                                    <span>#99CFF1</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-muestra-color">
+                                <span class="doc-swatch" style="background-color: var(--color-texto-principal);"></span>
+                                <div class="doc-token-info">
+                                    <strong>Negro JEI</strong>
+                                    <code>--color-texto-principal</code>
+                                    <span>#1E2114</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-muestra-color">
+                                <span class="doc-swatch doc-swatch--borde" style="background-color: var(--color-fondo-tarjeta);"></span>
+                                <div class="doc-token-info">
+                                    <strong>Beige JEI</strong>
+                                    <code>--color-fondo-tarjeta</code>
+                                    <span>#FCF5ED</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-muestra-color">
+                                <span class="doc-swatch doc-swatch--borde" style="background-color: var(--color-fondo-principal);"></span>
+                                <div class="doc-token-info">
+                                    <strong>Blanco JEI</strong>
+                                    <code>--color-fondo-principal</code>
+                                    <span>#FEFDFB</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Escala tipográfica -->
+                        <h4 class="doc-categoria">Escala tipográfica (Desktop)</h4>
+                        <div class="doc-lista-tokens">
+                            <div class="doc-fila-token">
+                                <span class="doc-ejemplo-tipo" style="font-family: var(--fuente-titulos); font-size: var(--texto-tamano-display);">Display · Aa</span>
+                                <div class="doc-token-meta">
+                                    <code>--texto-tamano-display</code>
+                                    <span>2.5rem (40px) · Zalando Sans Expanded</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-fila-token">
+                                <span class="doc-ejemplo-tipo" style="font-family: var(--fuente-titulos); font-size: var(--texto-tamano-grande);">Títulos H2 · Aa</span>
+                                <div class="doc-token-meta">
+                                    <code>--texto-tamano-grande</code>
+                                    <span>1.75rem (28px) · Zalando Sans Expanded</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-fila-token">
+                                <span class="doc-ejemplo-tipo" style="font-family: var(--fuente-titulos); font-size: var(--texto-tamano-subtitulo);">Subtítulos H3 · Aa</span>
+                                <div class="doc-token-meta">
+                                    <code>--texto-tamano-subtitulo</code>
+                                    <span>1.15rem (18.4px) · Zalando Sans Expanded</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-fila-token">
+                                <span class="doc-ejemplo-tipo" style="font-size: var(--texto-tamano-base);">Texto base · Aa</span>
+                                <div class="doc-token-meta">
+                                    <code>--texto-tamano-base</code>
+                                    <span>1rem (16px) · Zalando Sans</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-fila-token">
+                                <span class="doc-ejemplo-tipo" style="font-size: var(--texto-tamano-pequeno);">Texto pequeño · Aa</span>
+                                <div class="doc-token-meta">
+                                    <code>--texto-tamano-pequeno</code>
+                                    <span>0.875rem (14px) · Zalando Sans</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Escala de espaciado -->
+                        <h4 class="doc-categoria">Escala de espaciado</h4>
+                        <div class="doc-lista-tokens">
+                            <div class="doc-fila-token">
+                                <div class="doc-barra-espacio-wrap">
+                                    <span class="doc-barra-espacio" style="width: var(--espacio-xs);"></span>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <code>--espacio-xs</code>
+                                    <span>0.5rem (8px)</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-fila-token">
+                                <div class="doc-barra-espacio-wrap">
+                                    <span class="doc-barra-espacio" style="width: var(--espacio-sm);"></span>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <code>--espacio-sm</code>
+                                    <span>1rem (16px)</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-fila-token">
+                                <div class="doc-barra-espacio-wrap">
+                                    <span class="doc-barra-espacio" style="width: var(--espacio-md);"></span>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <code>--espacio-md</code>
+                                    <span>1.5rem (24px)</span>
+                                </div>
+                            </div>
+
+                            <div class="doc-fila-token">
+                                <div class="doc-barra-espacio-wrap">
+                                    <span class="doc-barra-espacio" style="width: var(--espacio-lg);"></span>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <code>--espacio-lg</code>
+                                    <span>3rem (48px)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Punto D:  Inventario de componentes (nota: sin div bloque)-->
+                        <h3 class="doc-subtitulo">d)  Inventario de componentes</h3>
+                       <p class="doc-intro">Muestra visual de los componentes más representativos organizados según la metodología Atomic Design y sus respectivas clases CSS.</p>
+
+                        <!-- NIVEL 1: ÁTOMOS -->
+                        <h4 class="doc-categoria">1. Átomos</h4>
+                        <div class="doc-grilla-inventario">
+                            <!-- Átomo: Botón primario -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview">
+                                    <button type="button" class="btn-primario">Botón primario</button>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Botón de acción (CTA)</strong>
+                                    <code>.btn-primario</code>
+                                </div>
+                            </div>
+
+                            <!-- Átomo: Botón secundario -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview">
+                                    <button type="button" class="btn-secundario">Botón secundario</button>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Botón alternativo</strong>
+                                    <code>.btn-secundario</code>
+                                </div>
+                            </div>
+
+                            <!-- Átomo: Etiqueta de categoría -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview">
+                                    <span class="etiqueta-categoria">Educación</span>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Etiqueta / Badge</strong>
+                                    <code>.etiqueta-categoria</code>
+                                </div>
+                            </div>
+
+                            <!-- Átomo: Ícono de servicio -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview">
+                                    <span class="icono-servicio" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M12 21s-7-4.35-9.5-8.5C.6 9.35 2.4 5 6.5 5c2.2 0 4 1.2 5.5 3 1.5-1.8 3.3-3 5.5-3C21.6 5 23.4 9.35 21.5 12.5 19 16.65 12 21 12 21z"/>
+                                            <path d="M12 9v6"/>
+                                            <path d="M9 12h6"/>
+                                        </svg>
+                                    </span>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Contenedor de ícono</strong>
+                                    <code>.icono-servicio</code>
+                                </div>
+                            </div>
+
+                            <!-- Átomo: Campo de formulario -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview">
+                                    <input type="text" class="campo-input" placeholder="Campo de texto..." aria-label="Ejemplo de campo de texto" readonly>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Input de formulario</strong>
+                                    <code>.campo-input</code>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- NIVEL 2: MOLÉCULAS -->
+                        <h4 class="doc-categoria">2. Moléculas</h4>
+                        <div class="doc-grilla-inventario doc-grilla-inventario--2cols">
+                            <!-- Molécula: Tarjeta de Comunidad (con Container Query) -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview doc-preview--bloque">
+                                    <article class="tarjeta-comunidad">
+                                        <div class="tarjeta-comunidad-cuerpo">
+                                            <div class="icono-servicio" aria-hidden="true">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                                </svg>
+                                            </div>
+                                            <div class="texto-comunidad">
+                                                <h3>Kermés familiar</h3>
+                                                <p class="descripcion-comunidad">Molécula con Container Query que adapta su cabecera según el ancho disponible.</p>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Tarjeta de servicio comunitario</strong>
+                                    <code>.tarjeta-comunidad</code>
+                                </div>
+                            </div>
+
+                            <!-- Molécula: Bloque de datos de ubicación -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview doc-preview--bloque">
+                                    <div class="datos-ubicacion">
+                                        <div class="item-ubicacion">
+                                            <h3>Dirección</h3>
+                                            <p>JEI Calle 140 y 525, San Carlos</p>
+                                        </div>
+                                        <div class="item-ubicacion">
+                                            <h3>Horarios</h3>
+                                            <p>Lunes a Viernes: 09:00 - 18:00 hs</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Ficha de información de sede</strong>
+                                    <code>.datos-ubicacion</code>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- NIVEL 3: ORGANISMOS -->
+                        <h4 class="doc-categoria">3. Organismos</h4>
+                        <div class="doc-lista-tokens">
+                            <!-- Organismo: Encabezado principal -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview doc-preview--bloque">
+                                    <div class="encabezado-principal doc-preview-header">
+                                        <span class="logo">Plan FinEs · JEI</span>
+                                        <nav aria-label="Ejemplo de navegación">
+                                            <a href="#inicio">Inicio</a>
+                                            <a href="#actividades">Talleres</a>
+                                            <a href="#salud-comunidad">Salud</a>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Barra de navegación institucional</strong>
+                                    <code>.encabezado-principal</code>
+                                </div>
+                            </div>
+
+                            <!-- Organismo: Sistema de Grilla -->
+                            <div class="doc-item-inventario">
+                                <div class="doc-preview doc-preview--bloque">
+                                    <div class="grilla-sistema doc-preview-grilla">
+                                        <div class="doc-celda-grilla span-t-3 span-d-4">Columna (4/12)</div>
+                                        <div class="doc-celda-grilla span-t-3 span-d-4">Columna (4/12)</div>
+                                        <div class="doc-celda-grilla span-t-6 span-d-4">Columna (4/12)</div>
+                                    </div>
+                                </div>
+                                <div class="doc-token-meta">
+                                    <strong>Sistema de grilla responsiva (1 → 6 → 12 cols)</strong>
+                                    <code>.grilla-sistema</code>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- PUNTO E: Decisiones técnicas -->
+                    <div class="doc-bloque">
+                        <h3 class="doc-subtitulo">e) Decisiones técnicas</h3>
+                        <p class="doc-intro">
+                            La estructura general de la página se armó con <code>CSS Grid</code>, dividiendo el sitio en <code>encabezado</code>, <code>contenido</code> y <code>pie</code>, y apilando cada sección mediante <code>grid-template-areas</code>. Para acomodar los bloques internos armé una grilla adaptable (<code>.grilla-sistema</code>) pensada desde celular: en mobile (hasta <code>767px</code>) todo se apila en 1 columna, en tablet (<code>768px</code> a <code>1023px</code>) pasa a 6 columnas para poner elementos de a pares, y en escritorio (<code>1024px</code> o más) se despliega en 12 columnas, lo que permite combinar filas de tres tarjetas o bloques asimétricos como el mapa y los datos de ubicación.
+                        </p>
+                        <p class="doc-intro">
+                            Para que los componentes no dependan solo del tamaño de la pantalla, usé <code>Container Queries</code> (<code>@container</code>) en las tarjetas de <em>Salud y Comunidad</em> (<code>.tarjeta-comunidad</code>) y de <em>Talleres</em> (<code>.tarjeta-actividad</code>). De esta manera, si una tarjeta queda en una columna angosta acomoda su contenido en vertical, pero cuando tiene espacio suficiente reordena el ícono o la imagen en horizontal, adaptándose por sí sola al lugar donde se ubique.
+                        </p>
+                        <p class="doc-intro">
+                            Lo que más costó resolver fue ajustar el sistema de grillas junto con los espaciados entre secciones. Al estar todo conectado, escribir mal un solo símbolo o letra, con un punto y coma mal ubicado en las áreas del grid o un carácter erróneo desacomodaba al instante los márgenes y el ancho de las columnas, así que hubo que revisar el código con mucha atención para que quedara prolijo en todas las resoluciones.
+                        </p>
+                    </div>
+                    <!-- Botón para cerrar la documentación -->
+                    <div class="doc-cierre-wrap">
+                        <button type="button" class="btn-cerrar-doc" onclick="const doc = this.closest('details'); doc.open = false; doc.scrollIntoView({ behavior: 'smooth', block: 'center' });">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="18 15 12 9 6 15"/>
+                            </svg>
+                            <span>Cerrar</span>
+                        </button>
+                    </div>
+                </div>
+            </details>
+        </section>
+    </main>
+
+    <!-- Organismo: Pie de página -->
+    <footer class="pie-pagina">
+        <div class="footer-contenido">
+            <div class="footer-info">
+                <span>JEI Calle 140 y 525, San Carlos</span>
+                <span class="footer-separador" aria-hidden="true">|</span>
+                <a href="mailto:plan.fines@educacion.gob.ar">plan.fines@educacion.gob.ar</a>
+            </div>
+
+            <nav class="footer-redes" aria-label="Redes sociales">
+                <a href="https://www.instagram.com/jei_lp/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de JEI La Plata">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                    <span>Instagram (@jei_lp)</span>
+                </a>
+                <a href="https://www.facebook.com/p/JEI-Justicia-Educaci%C3%B3n-e-Igualdad-61568812120770/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de JEI Justicia Educación e Igualdad">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                    <span>Facebook</span>
+                </a>
+            </nav>
+
+            <p class="footer-copy">&copy; 2026 - Centro Cultural JEI · Plan FinEs</p>
+        </div>
+    </footer>
+</body>
+</html>
